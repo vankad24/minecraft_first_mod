@@ -25,6 +25,7 @@ public class ModBlocks {
                                     .mapColor(MapColor.COLOR_YELLOW)
                                     .strength(3.0F, 6.0F)
                                     .sound(SoundType.STONE)
+                                    .requiresCorrectToolForDrops()
                     )
             );
 }
