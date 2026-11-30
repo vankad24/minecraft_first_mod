@@ -12,14 +12,14 @@ import net.minecraftforge.registries.RegistryObject;
 
 public class ModBlocks {
 
-    public static final DeferredRegister<Block> BLOCKS =
+    public static final DeferredRegister<Block> BLOCKS_REGISTER =
             DeferredRegister.create(
                     ForgeRegistries.BLOCKS,
                     Main.MOD_ID
             );
 
     public static final RegistryObject<Block> FIRST_BLOCK =
-            BLOCKS.register("first_block", () ->
+            BLOCKS_REGISTER.register("first_block", () ->
                     new Block(
                             BlockBehaviour.Properties.of()
                                     .mapColor(MapColor.COLOR_YELLOW)

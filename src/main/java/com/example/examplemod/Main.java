@@ -2,10 +2,8 @@
 package com.example.examplemod;
 
 
-import com.example.examplemod.ModBlocks;
 import com.mojang.logging.LogUtils;
 import net.minecraftforge.fml.common.Mod;
-import net.minecraftforge.eventbus.api.IEventBus;
 import net.minecraftforge.fml.javafmlmod.FMLJavaModLoadingContext;
 import org.slf4j.Logger;
 
@@ -21,7 +19,7 @@ public class Main {
         LOGGER.info("Hello from LOGGER!!!");
         var modEventBus = context.getModEventBus();
 
-        ModBlocks.BLOCKS.register(modEventBus);
-        ModItems.ITEMS.register(modEventBus);
+        ModBlocks.BLOCKS_REGISTER.register(modEventBus);
+        ModItems.ITEMS_REGISTER.register(modEventBus);
     }
 }
