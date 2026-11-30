@@ -17,7 +17,8 @@ public class Main {
     private static final Logger LOGGER = LogUtils.getLogger();
 
     public Main(FMLJavaModLoadingContext context) {
-
+        System.out.println("Hello from sout!!!");
+        LOGGER.info("Hello from LOGGER!!!");
         var modEventBus = context.getModEventBus();
 
         ModBlocks.BLOCKS.register(modEventBus);

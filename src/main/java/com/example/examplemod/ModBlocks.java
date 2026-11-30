@@ -18,7 +18,7 @@ public class ModBlocks {
                     Main.MOD_ID
             );
 
-    public static final RegistryObject<Block> RUBY_BLOCK =
+    public static final RegistryObject<Block> FIRST_BLOCK =
             BLOCKS.register("first_block", () ->
                     new Block(
                             BlockBehaviour.Properties.of()

@@ -17,10 +17,10 @@ public class ModItems {
                     Main.MOD_ID
             );
 
-    public static final RegistryObject<Item> RUBY_BLOCK_ITEM =
+    public static final RegistryObject<Item> FIRST_BLOCK_ITEM =
             ITEMS.register("first_block", () ->
                     new BlockItem(
-                            ModBlocks.RUBY_BLOCK.get(),
+                            ModBlocks.FIRST_BLOCK.get(),
                             new Item.Properties()
                     )
             );
