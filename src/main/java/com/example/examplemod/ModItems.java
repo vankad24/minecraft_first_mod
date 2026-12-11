@@ -2,6 +2,7 @@ package com.example.examplemod;
 
 
 
+import com.example.examplemod.items.YummyBall;
 import net.minecraft.world.item.BlockItem;
 import net.minecraft.world.item.Item;
 
@@ -34,5 +35,8 @@ public class ModItems {
     }
 
     public static final RegistryObject<Item> FIRST_BLOCK_ITEM = register_base_on_block(ModBlocks.FIRST_BLOCK);
+
+    public static final RegistryObject<Item> YUMMY_BALL = register("yummy_ball", YummyBall::new);
+
 }
 
