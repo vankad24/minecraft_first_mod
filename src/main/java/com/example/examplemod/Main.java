@@ -21,5 +21,7 @@ public class Main {
 
         ModBlocks.BLOCKS_REGISTER.register(modEventBus);
         ModItems.ITEMS_REGISTER.register(modEventBus);
+
+        ModCreativeModeTabs.register(modEventBus);
     }
 }
